@@ -2,217 +2,721 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Minecraft Guide</title>
 
+
     <style>
+
+        /* =========================
+           BASIC
+        ========================= */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
 
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101510;
-            color: #e8e8e8;
-            line-height: 1.6;
+
+            font-family: Arial, Helvetica, sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at top,
+                    #17261a 0%,
+                    #0d140e 38%,
+                    #070a07 100%
+                );
+
+            color: #d7e0d7;
+
+            line-height: 1.7;
         }
 
-        /* TOP */
+
+        /* =========================
+           HEADER
+        ========================= */
 
         header {
-            background: #0b0b0b;
-            padding: 35px 20px;
+
+            position: relative;
+
+            background: #080c09;
+
+            padding: 75px 20px;
+
             text-align: center;
-            border-bottom: 4px solid #3fa34d;
+
+            border-bottom: 3px solid #3fa34d;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 5px 25px #000000aa,
+                0 0 25px #3fa34d22;
         }
+
+
+        header::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 350px;
+            height: 350px;
+
+            top: -220px;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            background: #3fa34d22;
+
+            border-radius: 50%;
+
+            filter: blur(35px);
+
+            animation:
+                headerGlow 4s ease-in-out infinite alternate;
+        }
+
+
+        @keyframes headerGlow {
+
+            from {
+
+                opacity: 0.3;
+
+                transform:
+                    translateX(-50%)
+                    scale(0.8);
+            }
+
+            to {
+
+                opacity: 0.8;
+
+                transform:
+                    translateX(-50%)
+                    scale(1.2);
+            }
+
+        }
+
+
+        /* NO GLOW ANIMATION ON TITLE */
 
         header h1 {
+
+            position: relative;
+
             margin: 0;
-            color: #55d65c;
-            font-size: 42px;
+
+            color: #61e66b;
+
+            font-size: 48px;
         }
+
 
         header p {
-            color: #aaa;
-            margin-top: 8px;
+
+            position: relative;
+
+            margin-top: 12px;
+
+            color: #9da99e;
+
+            font-size: 17px;
         }
 
 
-        /* NAVIGATION */
+        /* =========================
+           NAVIGATION
+        ========================= */
 
         nav {
-            background: #151a15;
-            padding: 15px;
-            text-align: center;
+
             position: sticky;
+
             top: 0;
-            z-index: 10;
-            border-bottom: 1px solid #2c4d2f;
+
+            z-index: 100;
+
+            padding: 14px;
+
+            text-align: center;
+
+            background: #101610ee;
+
+            border-bottom: 1px solid #294f2e;
+
+            backdrop-filter: blur(10px);
+
+            box-shadow:
+                0 5px 18px #00000066;
         }
+
 
         nav a {
-            color: #ddd;
+
+            display: inline-block;
+
+            margin: 4px 5px;
+
+            padding: 8px 12px;
+
+            color: #aebaae;
+
             text-decoration: none;
-            margin: 0 12px;
+
             font-weight: bold;
+
+            border-radius: 7px;
+
+            border: 1px solid transparent;
+
+            transition:
+                color 0.25s ease,
+                background 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
         }
+
 
         nav a:hover {
-            color: #55d65c;
+
+            color: #70f579;
+
+            background: #16351b;
+
+            border-color: #3fa34d;
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 0 10px #3fa34d66,
+                0 5px 15px #00000088;
         }
 
 
-        /* MAIN */
+        /* =========================
+           MAIN
+        ========================= */
 
         main {
-            width: 90%;
-            max-width: 1000px;
+
+            width: 92%;
+
+            max-width: 1050px;
+
             margin: auto;
         }
 
+
+        /* =========================
+           SECTIONS
+        ========================= */
+
         section {
-            background: #181d18;
-            margin: 30px 0;
-            padding: 25px;
-            border-radius: 10px;
-            border: 1px solid #263a28;
-            box-shadow: 0 4px 12px #00000066;
+
+            position: relative;
+
+            background: #131a14;
+
+            margin: 35px 0;
+
+            padding: 30px;
+
+            border-radius: 12px;
+
+            border: 1px solid #29402c;
+
+            box-shadow:
+                0 8px 25px #00000066;
+
+            overflow: hidden;
+
+            transition:
+                transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease,
+                background 0.35s ease;
         }
+
+
+        /* GREEN LIGHT INSIDE CARDS */
+
+        section::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 130px;
+            height: 130px;
+
+            top: -75px;
+            right: -75px;
+
+            background: #3fa34d18;
+
+            border-radius: 50%;
+
+            filter: blur(20px);
+
+            transition:
+                transform 0.5s ease,
+                opacity 0.5s ease;
+        }
+
+
+        section:hover::before {
+
+            transform: scale(2.5);
+
+            opacity: 1;
+        }
+
 
         section:hover {
-            border-color: #3fa34d;
+
+            transform: translateY(-7px);
+
+            background: #162019;
+
+            border-color: #48c957;
+
+            box-shadow:
+                0 15px 35px #000000aa,
+                0 0 20px #3fa34d33;
         }
 
 
-        /* HEADINGS */
+        /* =========================
+           HEADINGS
+        ========================= */
 
         h2 {
-            color: #55d65c;
-            border-bottom: 1px solid #315d35;
-            padding-bottom: 8px;
+
+            position: relative;
+
+            margin-top: 0;
+
+            color: #61e66b;
+
+            border-bottom: 1px solid #315c36;
+
+            padding-bottom: 10px;
+
+            text-shadow:
+                0 0 8px #3fa34d44;
+
+            transition:
+                color 0.3s ease,
+                text-shadow 0.3s ease;
         }
+
+
+        section:hover h2 {
+
+            color: #70f579;
+
+            text-shadow:
+                0 0 8px #55d65c,
+                0 0 18px #3fa34d88;
+        }
+
 
         h3 {
-            color: #b8e986;
-            margin-top: 25px;
+
+            margin-top: 28px;
+
+            color: #b9e98d;
+
+            transition:
+                color 0.25s ease,
+                transform 0.25s ease;
         }
 
 
-        /* LISTS */
+        h3:hover {
+
+            color: #d0ff9e;
+
+            transform: translateX(5px);
+        }
+
+
+        p {
+
+            color: #ced7ce;
+        }
+
+
+        /* =========================
+           LISTS
+        ========================= */
 
         ul {
+
             padding-left: 25px;
         }
 
+
         li {
+
             margin: 7px 0;
+
+            transition:
+                color 0.2s ease,
+                transform 0.2s ease;
         }
+
+
+        li:hover {
+
+            color: #6bea74;
+
+            transform: translateX(6px);
+        }
+
 
         li::marker {
+
             color: #55d65c;
         }
 
 
-        /* LINKS */
+        /* =========================
+           LINKS
+        ========================= */
 
         a {
-            color: #6ee77a;
+
+            color: #65e970;
+
+            transition: 0.25s;
         }
+
 
         a:hover {
-            color: white;
+
+            color: #8aff91;
         }
 
 
-        /* LEGEND TIP */
+        /* =========================
+           PVP BUTTON
+        ========================= */
+
+        .pvp-button {
+
+            display: inline-block;
+
+            margin-top: 12px;
+
+            padding: 12px 22px;
+
+            background: #153619;
+
+            color: #69ed73;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border: 1px solid #3fa34d;
+
+            border-radius: 8px;
+
+            box-shadow:
+                0 0 8px #3fa34d22;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+
+        .pvp-button:hover {
+
+            background: #225b29;
+
+            color: #8cff93;
+
+            transform:
+                translateY(-4px)
+                scale(1.03);
+
+            border-color: #62ed6b;
+
+            box-shadow:
+                0 0 12px #55d65c88,
+                0 0 30px #3fa34d44;
+        }
+
+
+        /* =========================
+           LEGEND TIP
+        ========================= */
 
         .legend-tip {
+
+            position: relative;
+
             background: #102713;
+
             border-left: 4px solid #55d65c;
-            padding: 12px 15px;
-            margin: 20px 0;
-            border-radius: 5px;
+
+            padding: 15px 18px;
+
+            margin: 22px 0;
+
+            border-radius: 6px;
+
+            box-shadow:
+                0 0 0 transparent;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
         }
+
+
+        .legend-tip:hover {
+
+            transform:
+                translateX(8px)
+                scale(1.01);
+
+            background: #16381b;
+
+            border-color: #6df477;
+
+            box-shadow:
+                0 0 12px #55d65c55,
+                0 0 25px #3fa34d22;
+        }
+
 
         .legend-tip b {
-            color: #55d65c;
+
+            color: #62ed6b;
+
+            text-shadow:
+                0 0 8px #3fa34d66;
         }
 
 
-        /* BUILDING SECTION */
+        /* =========================
+           BUILDING SECTION
+        ========================= */
 
         #building {
+
             border: 2px solid #3fa34d;
-            background: #141b14;
+
+            background: #141d15;
+
+            box-shadow:
+                0 8px 25px #00000066,
+                0 0 10px #3fa34d22;
         }
+
+
+        #building:hover {
+
+            border-color: #63e96d;
+
+            box-shadow:
+                0 15px 40px #000000aa,
+                0 0 25px #3fa34d55,
+                inset 0 0 20px #3fa34d0c;
+        }
+
 
         .building-rule {
-            background: #0b0b0b;
-            padding: 18px;
+
+            background: #0b100c;
+
+            padding: 20px;
+
             text-align: center;
+
             border-radius: 8px;
-            margin-top: 20px;
+
+            margin-top: 25px;
+
+            border: 1px solid #315b35;
+
+            transition:
+                background 0.3s ease,
+                border-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
         }
+
+
+        .building-rule:hover {
+
+            background: #122215;
+
+            border-color: #55d65c;
+
+            transform: scale(1.02);
+
+            box-shadow:
+                0 0 18px #3fa34d44;
+        }
+
 
         .building-rule b {
+
             color: #55d65c;
-            font-size: 18px;
+
+            font-size: 19px;
+
+            text-shadow:
+                0 0 8px #3fa34d66;
         }
 
 
-        /* SMALL TEXT */
+        /* =========================
+           SMALL NOTE
+        ========================= */
 
         .small-note {
-            color: #999;
+
+            color: #8f9b90;
+
             font-size: 14px;
         }
 
 
-        /* FOOTER */
+        /* =========================
+           FOOTER
+        ========================= */
 
         footer {
-            background: #080908;
+
+            background: #070a07;
+
             text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-            color: #888;
-            border-top: 2px solid #263a28;
+
+            padding: 35px 20px;
+
+            margin-top: 50px;
+
+            color: #7f8b80;
+
+            border-top: 2px solid #263d29;
+
+            box-shadow:
+                0 -5px 25px #00000055;
         }
+
 
         footer b {
+
             color: #55d65c;
+
+            text-shadow:
+                0 0 8px #3fa34d66;
         }
 
 
-        /* MOBILE */
+        /* =========================
+           MOBILE
+        ========================= */
 
-        @media (max-width: 600px) {
+        @media (max-width: 650px) {
+
+            header {
+
+                padding: 60px 15px;
+            }
+
 
             header h1 {
-                font-size: 30px;
+
+                font-size: 34px;
             }
+
+
+            header p {
+
+                font-size: 14px;
+            }
+
 
             nav a {
-                display: inline-block;
-                margin: 5px 7px;
+
+                font-size: 13px;
+
+                margin: 4px;
             }
 
+
             section {
-                padding: 18px;
+
+                padding: 20px;
+
+                margin: 25px 0;
+            }
+
+        }
+
+
+        /* =========================
+           REDUCED MOTION
+        ========================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+
+                animation: none !important;
+
+                transition: none !important;
+
+                scroll-behavior: auto !important;
             }
 
         }
 
     </style>
+
 </head>
 
 
 <body>
 
 
+<!-- =========================
+     HEADER
+========================= -->
+
 <header>
 
-    <h1>⛏️ Minecraft Guide</h1>
+    <h1>Minecraft Guide</h1>
 
     <p>
         PvP • Crafting • Mining • Building • Multiplayer
@@ -221,13 +725,21 @@
 </header>
 
 
+<!-- =========================
+     NAVIGATION
+========================= -->
+
 <nav>
 
-    <a href="pvp.html" target="_blank">PvP</a>
-    <a href="#crafting">Crafting</a>
-    <a href="#difference">Multiplayer</a>
-    <a href="#mining">Mining</a>
-    <a href="#building">Building</a>
+    <a href="#pvp">⚔️ PvP</a>
+
+    <a href="#crafting">🛠️ Crafting</a>
+
+    <a href="#difference">🌍 Multiplayer</a>
+
+    <a href="#mining">⛏️ Mining</a>
+
+    <a href="#building">🏠 Building</a>
 
 </nav>
 
@@ -235,290 +747,412 @@
 <main>
 
 
-    <!-- PVP -->
+<!-- =========================
+     PVP
+========================= -->
 
-    <section id="pvp">
+<section id="pvp">
 
-        <h2>⚔️ PvP</h2>
+    <h2>⚔️ PvP</h2>
+
+    <p>
+        PvP is basically fighting other players. It looks easy at first,
+        but good movement and timing take a lot of practice.
+    </p>
+
+
+    <h3>Some useful tips</h3>
+
+    <ul>
+
+        <li>Keep your crosshair near the enemy.</li>
+
+        <li>Don't just stand in one place.</li>
+
+        <li>Learn how to strafe.</li>
+
+        <li>Keep your food ready.</li>
+
+        <li>Don't panic when your health gets low.</li>
+
+        <li>Practice your aim before playing serious PvP.</li>
+
+    </ul>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Don't always rush the enemy. Sometimes waiting for the right
+        moment gives you an easy hit.
+
+    </div>
+
+
+    <a
+        href="pvp.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pvp-button"
+    >
+        ⚔️ Open Full PvP Guide →
+    </a>
+
+</section>
+
+
+<!-- =========================
+     CRAFTING
+========================= -->
+
+<section id="crafting">
+
+    <h2>🛠️ Crafting</h2>
+
+    <p>
+        Crafting is one of the first things you need to learn in Minecraft.
+        You start with simple wooden tools and slowly upgrade your gear.
+    </p>
+
+
+    <h3>Useful things to craft early</h3>
+
+    <ul>
+
+        <li>Crafting Table</li>
+
+        <li>Wooden Pickaxe</li>
+
+        <li>Stone Pickaxe</li>
+
+        <li>Furnace</li>
+
+        <li>Chest</li>
+
+        <li>Shield</li>
+
+        <li>Iron Pickaxe</li>
+
+        <li>Bucket</li>
+
+    </ul>
+
+
+    <p>
+        Try to get stone and iron quickly. Having an iron pickaxe and
+        a shield makes early survival much easier.
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Always keep a crafting table and some wood with you when
+        going far from your base.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SINGLE PLAYER VS MULTIPLAYER
+========================= -->
+
+<section id="difference">
+
+    <h2>🌍 Single Player vs Multiplayer</h2>
+
+
+    <h3>Single Player</h3>
+
+    <p>
+        In single player, it's just you and your world. You can build,
+        explore and play whenever you want.
+    </p>
+
+
+    <ul>
+
+        <li>Play at your own speed.</li>
+
+        <li>Good for survival worlds.</li>
+
+        <li>Great for large building projects.</li>
+
+        <li>You control your own world.</li>
+
+    </ul>
+
+
+    <h3>Multiplayer</h3>
+
+    <p>
+        Multiplayer is more social. You can play with friends or join
+        public servers and meet other players.
+    </p>
+
+
+    <ul>
+
+        <li>Play with friends.</li>
+
+        <li>Build together.</li>
+
+        <li>Trade items.</li>
+
+        <li>Play PvP.</li>
+
+        <li>Try different server game modes.</li>
+
+    </ul>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Multiplayer is usually more fun with friends, but remember
+        that every server can have different rules.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MINING
+========================= -->
+
+<section id="mining">
+
+    <h2>⛏️ Mining Tips</h2>
+
+    <p>
+        Mining can be really useful, but going underground without
+        preparation is a good way to lose your stuff.
+    </p>
+
+
+    <h3>Take these things with you</h3>
+
+    <ul>
+
+        <li>Pickaxe</li>
+
+        <li>Food</li>
+
+        <li>Torches</li>
+
+        <li>Water Bucket</li>
+
+        <li>Some building blocks</li>
+
+        <li>Extra tools if possible</li>
+
+    </ul>
+
+
+    <h3>While mining</h3>
+
+    <ul>
+
+        <li>Light up dark areas.</li>
+
+        <li>Keep an eye out for lava.</li>
+
+        <li>Don't dig straight down.</li>
+
+        <li>Don't fill your inventory with useless blocks.</li>
+
+        <li>Remember where you came from.</li>
+
+    </ul>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Put torches on one side of the cave while entering. It makes
+        finding your way back much easier.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BUILDING
+========================= -->
+
+<section id="building">
+
+    <h2>🏠 Building</h2>
+
+
+    <p>
+        This is probably my favourite part of Minecraft. You don't need
+        to be an amazing builder from the start. Just keep trying
+        different shapes and blocks.
+    </p>
+
+
+    <h3>1. Start with the shape</h3>
+
+    <p>
+        Don't immediately start placing random blocks. First decide
+        what the building is going to look like.
+    </p>
+
+
+    <ul>
+
+        <li>Make a simple foundation.</li>
+
+        <li>Decide where the rooms will go.</li>
+
+        <li>Think about the height of the building.</li>
+
+    </ul>
+
+
+    <h3>2. Don't make everything a box</h3>
+
+    <p>
+        A simple box can work, but adding small sections makes the
+        building look much better.
+    </p>
+
+
+    <ul>
+
+        <li>Add small towers.</li>
+
+        <li>Move some walls forward.</li>
+
+        <li>Add balconies.</li>
+
+        <li>Try different roof shapes.</li>
+
+    </ul>
+
+
+    <h3>3. Use a good block combination</h3>
+
+    <p>
+        You don't need 20 different blocks. Pick a few that look good
+        together and stick with them.
+    </p>
+
+
+    <ul>
+
+        <li>Main block</li>
+
+        <li>Secondary block</li>
+
+        <li>Roof block</li>
+
+        <li>Glass</li>
+
+        <li>Small decoration blocks</li>
+
+    </ul>
+
+
+    <h3>4. Add details</h3>
+
+    <p>
+        Small details can make a normal build look much better.
+    </p>
+
+
+    <ul>
+
+        <li>Windows</li>
+
+        <li>Lanterns</li>
+
+        <li>Fences</li>
+
+        <li>Plants</li>
+
+        <li>Stairs</li>
+
+        <li>Slabs</li>
+
+        <li>Trapdoors</li>
+
+    </ul>
+
+
+    <h3>5. Don't forget the area around the build</h3>
+
+    <p>
+        Even a good house can look boring if it is sitting on a
+        completely flat piece of grass.
+    </p>
+
+
+    <ul>
+
+        <li>Make a path to the house.</li>
+
+        <li>Add some trees.</li>
+
+        <li>Put lights around the area.</li>
+
+        <li>Add farms or small buildings.</li>
+
+        <li>Change the terrain a little.</li>
+
+    </ul>
+
+
+    <div class="building-rule">
 
         <p>
-            PvP is basically fighting other players. It looks easy at first,
-            but good movement and timing take a lot of practice.
+            <b>🔥 BUILDING RULE</b>
         </p>
-
-        <h3>Some useful tips</h3>
-
-        <ul>
-            <li>Keep your crosshair near the enemy.</li>
-            <li>Don't just stand in one place.</li>
-            <li>Learn how to strafe.</li>
-            <li>Keep your food ready.</li>
-            <li>Don't panic when your health gets low.</li>
-            <li>Practice your aim before playing serious PvP.</li>
-        </ul>
-
-        <div class="legend-tip">
-            <b>LEGEND TIP:</b>
-            Don't always rush the enemy. Sometimes waiting for the right
-            moment gives you an easy hit.
-        </div>
-
-    </section>
-
-
-    <!-- CRAFTING -->
-
-    <section id="crafting">
-
-        <h2>🛠️ Crafting</h2>
 
         <p>
-            Crafting is one of the first things you need to learn in Minecraft.
-            You start with simple wooden tools and slowly upgrade your gear.
+            Shape → Blocks → Details
         </p>
 
-        <h3>Useful things to craft early</h3>
+    </div>
 
-        <ul>
-            <li>Crafting Table</li>
-            <li>Wooden Pickaxe</li>
-            <li>Stone Pickaxe</li>
-            <li>Furnace</li>
-            <li>Chest</li>
-            <li>Shield</li>
-            <li>Iron Pickaxe</li>
-            <li>Bucket</li>
-        </ul>
 
-        <p>
-            Try to get stone and iron quickly. Having an iron pickaxe and
-            a shield makes early survival much easier.
-        </p>
+    <div class="legend-tip">
 
-        <div class="legend-tip">
-            <b>LEGEND TIP:</b>
-            Always keep a crafting table and some wood with you when
-            going far from your base.
-        </div>
+        <b>LEGEND TIP:</b>
 
-    </section>
+        Build a little, step back and look at it. If something looks
+        wrong, fix it before continuing.
 
+    </div>
 
-    <!-- SINGLE VS MULTIPLAYER -->
 
-    <section id="difference">
+    <div class="legend-tip">
 
-        <h2>🌍 Single Player vs Multiplayer</h2>
+        <b>LEGEND TIP:</b>
 
-        <h3>Single Player</h3>
+        Mixing stairs, slabs and full blocks can make a wall look
+        much less flat.
 
-        <p>
-            In single player, it's just you and your world. You can build,
-            explore and play whenever you want.
-        </p>
+    </div>
 
-        <ul>
-            <li>Play at your own speed.</li>
-            <li>Good for survival worlds.</li>
-            <li>Great for large building projects.</li>
-            <li>You control your own world.</li>
-        </ul>
-
-
-        <h3>Multiplayer</h3>
-
-        <p>
-            Multiplayer is more social. You can play with friends or join
-            public servers and meet other players.
-        </p>
-
-        <ul>
-            <li>Play with friends.</li>
-            <li>Build together.</li>
-            <li>Trade items.</li>
-            <li>Play PvP.</li>
-            <li>Try different server game modes.</li>
-        </ul>
-
-
-        <div class="legend-tip">
-            <b>LEGEND TIP:</b>
-            Multiplayer is usually more fun with friends, but remember
-            that every server can have different rules.
-        </div>
-
-    </section>
-
-
-    <!-- MINING -->
-
-    <section id="mining">
-
-        <h2>⛏️ Mining Tips</h2>
-
-        <p>
-            Mining can be really useful, but going underground without
-            preparation is a good way to lose your stuff.
-        </p>
-
-        <h3>Take these things with you</h3>
-
-        <ul>
-            <li>Pickaxe</li>
-            <li>Food</li>
-            <li>Torches</li>
-            <li>Water Bucket</li>
-            <li>Some building blocks</li>
-            <li>Extra tools if possible</li>
-        </ul>
-
-
-        <h3>While mining</h3>
-
-        <ul>
-            <li>Light up dark areas.</li>
-            <li>Keep an eye out for lava.</li>
-            <li>Don't dig straight down.</li>
-            <li>Don't fill your inventory with useless blocks.</li>
-            <li>Remember where you came from.</li>
-        </ul>
-
-
-        <div class="legend-tip">
-            <b>LEGEND TIP:</b>
-            Put torches on one side of the cave while entering. It makes
-            finding your way back much easier.
-        </div>
-
-    </section>
-
-
-    <!-- BUILDING -->
-
-    <section id="building">
-
-        <h2>🏠 Building</h2>
-
-        <p>
-            This is probably my favourite part of Minecraft. You don't need
-            to be an amazing builder from the start. Just keep trying
-            different shapes and blocks.
-        </p>
-
-
-        <h3>1. Start with the shape</h3>
-
-        <p>
-            Don't immediately start placing random blocks. First decide
-            what the building is going to look like.
-        </p>
-
-        <ul>
-            <li>Make a simple foundation.</li>
-            <li>Decide where the rooms will go.</li>
-            <li>Think about the height of the building.</li>
-        </ul>
-
-
-        <h3>2. Don't make everything a box</h3>
-
-        <p>
-            A simple box can work, but adding small sections makes the
-            building look much better.
-        </p>
-
-        <ul>
-            <li>Add small towers.</li>
-            <li>Move some walls forward.</li>
-            <li>Add balconies.</li>
-            <li>Try different roof shapes.</li>
-        </ul>
-
-
-        <h3>3. Use a good block combination</h3>
-
-        <p>
-            You don't need 20 different blocks. Pick a few that look good
-            together and stick with them.
-        </p>
-
-        <ul>
-            <li>Main block</li>
-            <li>Secondary block</li>
-            <li>Roof block</li>
-            <li>Glass</li>
-            <li>Small decoration blocks</li>
-        </ul>
-
-
-        <h3>4. Add details</h3>
-
-        <p>
-            Small details can make a normal build look much better.
-        </p>
-
-        <ul>
-            <li>Windows</li>
-            <li>Lanterns</li>
-            <li>Fences</li>
-            <li>Plants</li>
-            <li>Stairs</li>
-            <li>Slabs</li>
-            <li>Trapdoors</li>
-        </ul>
-
-
-        <h3>5. Don't forget the area around the build</h3>
-
-        <p>
-            Even a good house can look boring if it is sitting on a
-            completely flat piece of grass.
-        </p>
-
-        <ul>
-            <li>Make a path to the house.</li>
-            <li>Add some trees.</li>
-            <li>Put lights around the area.</li>
-            <li>Add farms or small buildings.</li>
-            <li>Change the terrain a little.</li>
-        </ul>
-
-
-        <div class="building-rule">
-
-            <p>
-                <b>🔥 BUILDING RULE</b>
-            </p>
-
-            <p>
-                Shape → Blocks → Details
-            </p>
-
-        </div>
-
-
-        <div class="legend-tip">
-
-            <b>LEGEND TIP:</b>
-            Build a little, step back and look at it. If something looks
-            wrong, fix it before continuing.
-
-        </div>
-
-
-        <div class="legend-tip">
-
-            <b>LEGEND TIP:</b>
-            Mixing stairs, slabs and full blocks can make a wall look
-            much less flat.
-
-        </div>
-
-    </section>
+</section>
 
 
 </main>
 
+
+<!-- =========================
+     FOOTER
+========================= -->
 
 <footer>
 
