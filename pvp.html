@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minecraft PvP Guide</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b0f0b;
+            color: #e4e4e4;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #070907;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 3px solid #3fa34d;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #55d65c;
+            font-size: 42px;
+        }
+
+        header p {
+            color: #999;
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #121812;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #29452d;
+        }
+
+        nav a {
+            display: inline-block;
+            color: #ddd;
+            text-decoration: none;
+            margin: 5px 9px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #55d65c;
+        }
+
+        main {
+            width: 92%;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .intro {
+            margin: 30px 0;
+            padding: 22px;
+            background: #111711;
+            border-left: 4px solid #3fa34d;
+            border-radius: 6px;
+        }
+
+        section {
+            background: #151a15;
+            margin: 30px 0;
+            padding: 30px;
+            border: 1px solid #293d2b;
+            border-radius: 10px;
+            box-shadow: 0 5px 18px #00000055;
+        }
+
+        section:hover {
+            border-color: #3fa34d;
+        }
+
+        h2 {
+            color: #55d65c;
+            font-size: 28px;
+            border-bottom: 1px solid #315d35;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #b8e986;
+            margin-top: 28px;
+        }
+
+        p {
+            color: #d8d8d8;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 7px 0;
+        }
+
+        li::marker {
+            color: #55d65c;
+        }
+
+        .sticker {
+            display: inline-flex;
+            width: 48px;
+            height: 48px;
+            align-items: center;
+            justify-content: center;
+            background: #0a0e0a;
+            border: 1px solid #355d38;
+            border-radius: 7px;
+            font-size: 29px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .legend-tip {
+            background: #102613;
+            border-left: 4px solid #55d65c;
+            padding: 14px 18px;
+            margin-top: 24px;
+            border-radius: 5px;
+        }
+
+        .legend-tip b {
+            color: #55d65c;
+        }
+
+        .progression {
+            background: #101510;
+            padding: 18px;
+            border-radius: 7px;
+            border: 1px solid #29452d;
+            margin-top: 12px;
+        }
+
+        .progression strong {
+            color: #6ee77a;
+        }
+
+        footer {
+            background: #070907;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 50px;
+            color: #888;
+            border-top: 2px solid #263a28;
+        }
+
+        footer strong {
+            color: #55d65c;
+        }
+
+        @media (max-width: 650px) {
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+
+            nav a {
+                font-size: 13px;
+                margin: 4px 5px;
+            }
+
+            .sticker {
+                width: 42px;
+                height: 42px;
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <header>
+
+        <h1>Minecraft PvP Guide</h1>
+
+        <p>
+            Movement, timing, positioning and PvP styles explained.
+        </p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="#mace">Mace</a>
+        <a href="#spear-mace">Spear + Mace</a>
+        <a href="#spear-elytra">Spear + Elytra</a>
+        <a href="#sword">Sword</a>
+        <a href="#crystal">Crystal</a>
+        <a href="#anchor">Anchor</a>
+        <a href="#axe">Axe</a>
+        <a href="#builduhc">Build UHC</a>
+        <a href="#manhunt">Manhunt</a>
+        <a href="#cart">Cart</a>
+        <a href="#diamond">Diamond SMP</a>
+        <a href="#netherite">Netherite SMP</a>
+
+    </nav>
+
+
+    <main>
+
+
+        <div class="intro">
+
+            <p>
+                Minecraft PvP isn't only about clicking fast.
+                A good player needs to understand movement, timing,
+                spacing, aim, positioning, inventory management and
+                the mechanics of the PvP style they are playing.
+            </p>
+
+        </div>
+
+
+        <!-- MACE -->
+
+        <section id="mace">
+
+            <h2>
+                <span class="sticker">🔨</span>
+                Mace PvP — HT & LT
+            </h2>
+
+            <p>
+                Mace PvP is heavily based around vertical movement.
+                Unlike normal sword PvP, getting above your opponent can
+                completely change the fight.
+            </p>
+
+            <p>
+                The mace becomes especially powerful when you can perform
+                a falling attack, so players spend a lot of time trying
+                to control their height and position.
+            </p>
+
+
+            <h3>LT Mace PvP</h3>
+
+            <p>
+                LT is a good starting point if you're learning mace combat.
+                Start with the basic mechanics instead of immediately trying
+                complicated techniques.
+            </p>
+
+
+            <h3>Height Control</h3>
+
+            <p>
+                Learn how your height affects your attack opportunity,
+                landing position and escape route.
+            </p>
+
+            <p>
+                You should always think about where you're going to land.
+                A common mistake is getting good height but then landing
+                somewhere terrible.
+            </p>
+
+
+            <h3>Movement</h3>
+
+            <ul>
+                <li>Practice strafing.</li>
+                <li>Learn jump timing.</li>
+                <li>Change direction instead of moving predictably.</li>
+                <li>Learn to control your landing.</li>
+                <li>Move around obstacles effectively.</li>
+            </ul>
+
+
+            <h3>Defensive Movement</h3>
+
+            <p>
+                If your attack doesn't work, don't just continue attacking.
+                Be ready to move away, gain distance, change your height
+                or reposition.
+            </p>
+
+
+            <h3>Item Switching</h3>
+
+            <p>
+                Mace PvP can involve switching between the mace, movement
+                items, defensive items and other utility items.
+            </p>
+
+            <p>
+                Fast switching is useful, but knowing what you need before
+                switching is even more important.
+            </p>
+
+
+            <h3>HT Mace PvP</h3>
+
+            <p>
+                HT players combine the basic mechanics much more quickly.
+                The fight becomes more about prediction, movement, timing
+                and reactions.
+            </p>
+
+
+            <h3>Wind Charges</h3>
+
+            <p>
+                Wind charges can dramatically change your movement.
+                They can help with gaining height, changing direction
+                or escaping.
+            </p>
+
+            <p>
+                Don't use them randomly. If you use one without knowing
+                where you're going, you can actually put yourself in
+                a worse position.
+            </p>
+
+
+            <h3>Elytra and Water</h3>
+
+            <p>
+                Elytra can add another layer of movement, while water can
+                help control fall damage and recover from mistakes.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                In mace PvP, don't only watch your opponent — watch your
+                own height and landing position too.
+            </div>
+
+        </section>
+
+
+        <!-- SPEAR + MACE -->
+
+        <section id="spear-mace">
+
+            <h2>
+                <span class="sticker">🔱</span>
+                Spear + Mace
+            </h2>
+
+            <p>
+                Spear + mace is interesting because the two weapons can
+                have different roles.
+            </p>
+
+            <p>
+                The biggest mistake is treating them as two random weapons.
+                Instead, give each one a purpose.
+            </p>
+
+
+            <h3>Spear</h3>
+
+            <p>
+                The spear can be useful for maintaining pressure and
+                controlling the fight when you're not in the ideal position
+                for a mace attack.
+            </p>
+
+            <p>
+                Think about:
+                <strong>Distance → Pressure → Positioning</strong>
+            </p>
+
+
+            <h3>Mace</h3>
+
+            <p>
+                The mace becomes more useful when you have a good opportunity
+                for a falling attack.
+            </p>
+
+            <p>
+                Instead of constantly holding it, look for the right moment
+                to create a mace opportunity.
+            </p>
+
+
+            <h3>Switching</h3>
+
+            <p>
+                Fast switching is useful, but smart switching is more important.
+                If you're constantly switching without gaining an advantage,
+                you're only making the fight harder to control.
+            </p>
+
+
+            <h3>Practice</h3>
+
+            <p>
+                Practice fighting with the spear first. Then practice with
+                the mace. Once you're comfortable with both, practice
+                switching between them.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                Don't switch because you CAN switch. Switch because the
+                situation gives you a reason to.
+            </div>
+
+        </section>
+
+
+        <!-- SPEAR ELYTRA -->
+
+        <section id="spear-elytra">
+
+            <h2>
+                <span class="sticker">🪽</span>
+                Spear + Elytra
+            </h2>
+
+            <p>
+                Spear + Elytra focuses heavily on mobility.
+                Instead of fighting as if you're permanently on the ground,
+                you're constantly thinking about where you can move next.
+            </p>
+
+
+            <h3>Ground Movement</h3>
+
+            <p>
+                Before learning aerial movement, become comfortable with
+                normal movement.
+            </p>
+
+            <ul>
+                <li>Strafe properly.</li>
+                <li>Change direction.</li>
+                <li>Maintain distance.</li>
+                <li>Avoid predictable movement.</li>
+            </ul>
+
+
+            <h3>Elytra Movement</h3>
+
+            <p>
+                Elytra gives you much more freedom, but it also creates
+                new problems.
+            </p>
+
+            <p>
+                Think about:
+                <strong>Where am I flying?</strong>
+                <br>
+                <strong>Where am I landing?</strong>
+                <br>
+                <strong>Can my opponent predict my direction?</strong>
+            </p>
+
+
+            <h3>Don't Fly Randomly</h3>
+
+            <p>
+                Flying around constantly may look impressive, but it doesn't
+                automatically make you better.
+            </p>
+
+            <p>
+                Good movement should help create a better position.
+            </p>
+
+
+            <h3>Landing</h3>
+
+            <p>
+                Landing is extremely important. A bad landing can leave you
+                too close, too far away, in a corner or in a dangerous area.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                The best Elytra movement isn't the fastest movement —
+                it's movement that puts you where you want to be.
+            </div>
+
+        </section>
+
+
+        <!-- SWORD -->
+
+        <section id="sword">
+
+            <h2>
+                <span class="sticker">⚔️</span>
+                Sword PvP — Beast Level
+            </h2>
+
+            <p>
+                Sword PvP is one of the best ways to build your fundamental
+                PvP skills.
+            </p>
+
+            <p>
+                If you become really good at sword PvP, many other PvP
+                styles become easier because your aim, movement, timing,
+                spacing and reactions become stronger.
+            </p>
+
+
+            <h3>Aim</h3>
+
+            <p>
+                Your crosshair needs to stay near your opponent.
+                Don't only look at their body. Watch their movement and
+                predict where they're going.
+            </p>
+
+
+            <h3>Strafing</h3>
+
+            <p>
+                Strafing means moving sideways while fighting.
+                It makes your movement harder to predict.
+            </p>
+
+            <p>
+                Don't always strafe in exactly the same direction.
+                Good players can recognize patterns.
+            </p>
+
+
+            <h3>Spacing</h3>
+
+            <p>
+                Distance matters. Too far away and your attack won't connect.
+                Too close and you can lose control of your movement.
+            </p>
+
+
+            <h3>Combos</h3>
+
+            <p>
+                A combo isn't simply hitting someone repeatedly.
+                It is about maintaining enough control that your opponent
+                struggles to respond.
+            </p>
+
+
+            <h3>Sprint Control</h3>
+
+            <p>
+                Learn how sprinting interacts with your attacks and
+                knockback rather than simply running forward and clicking.
+            </p>
+
+
+            <h3>Reaction</h3>
+
+            <p>
+                Don't decide everything before the fight starts.
+                Watch what your opponent does and adapt to their habits.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                If your opponent becomes predictable, stop fighting
+                their character and start fighting their pattern.
+            </div>
+
+        </section>
+
+
+        <!-- CRYSTAL -->
+
+        <section id="crystal">
+
+            <h2>
+                <span class="sticker">💎</span>
+                Crystal PvP
+            </h2>
+
+            <p>
+                Crystal PvP has a much higher learning curve than basic
+                sword PvP.
+            </p>
+
+            <p>
+                It involves End Crystals, obsidian, defensive items,
+                inventory management, positioning and fast reactions.
+            </p>
+
+
+            <h3>Crystal Placement</h3>
+
+            <p>
+                Understand where crystals can be placed and how their
+                explosion affects the surrounding area.
+            </p>
+
+            <p>
+                Don't only think:
+                <strong>"Can I place a crystal?"</strong>
+            </p>
+
+            <p>
+                Think:
+                <strong>"If I place it here, what happens next?"</strong>
+            </p>
+
+
+            <h3>Positioning</h3>
+
+            <p>
+                Your position matters constantly. Avoid giving your
+                opponent an easy setup while looking for opportunities.
+            </p>
+
+
+            <h3>Totem Management</h3>
+
+            <p>
+                Keep track of your defensive items. A common beginner
+                mistake is focusing so much on attacking that they forget
+                about defense.
+            </p>
+
+
+            <h3>Inventory</h3>
+
+            <p>
+                Crystal PvP can require many items, so your hotbar should
+                feel familiar.
+            </p>
+
+
+            <h3>Speed</h3>
+
+            <p>
+                Speed matters, but don't maximize speed before understanding
+                what you're doing.
+            </p>
+
+            <p>
+                <strong>Understand → Practice → Increase Speed</strong>
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                Fast crystal PvP with bad decisions is still bad PvP.
+                Learn the correct action before trying to perform it faster.
+            </div>
+
+        </section>
+
+
+        <!-- ANCHOR -->
+
+        <section id="anchor">
+
+            <h2>
+                <span class="sticker">⚓</span>
+                Anchor PvP
+            </h2>
+
+            <p>
+                Anchor PvP is based around respawn anchors in the Nether.
+                It rewards players who understand positioning, timing
+                and defensive play.
+            </p>
+
+
+            <h3>Positioning</h3>
+
+            <p>
+                Understand where you're standing before making an
+                aggressive play.
+            </p>
+
+            <ul>
+                <li>Check your health.</li>
+                <li>Watch your opponent's position.</li>
+                <li>Pay attention to nearby blocks.</li>
+                <li>Know your escape route.</li>
+                <li>Keep defensive items ready.</li>
+            </ul>
+
+
+            <h3>Timing</h3>
+
+            <p>
+                Don't rush just because you have an anchor available.
+                A bad setup can give your opponent an opportunity instead.
+            </p>
+
+
+            <h3>Defense</h3>
+
+            <p>
+                Always understand what happens if your plan fails.
+                Ask yourself:
+                <strong>"If this doesn't work, where am I going?"</strong>
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                Before every risky play, have an escape plan.
+            </div>
+
+        </section>
+
+
+        <!-- AXE -->
+
+        <section id="axe">
+
+            <h2>
+                <span class="sticker">🪓</span>
+                Axe PvP
+            </h2>
+
+            <p>
+                Axe PvP has a different rhythm from sword PvP.
+                Axes have slower attacks but can be very useful against
+                shield users.
+            </p>
+
+
+            <h3>Shield Pressure</h3>
+
+            <p>
+                Learn when your opponent is depending heavily on their
+                shield and when you should change your approach.
+            </p>
+
+
+            <h3>Timing</h3>
+
+            <p>
+                Don't swing randomly. Learn to wait for useful attack
+                opportunities.
+            </p>
+
+
+            <h3>Movement</h3>
+
+            <p>
+                Movement still matters. Good positioning can create
+                much better attack opportunities.
+            </p>
+
+
+            <h3>Switching</h3>
+
+            <p>
+                Depending on the situation, you may want to change
+                weapons or defensive items.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                Axe PvP rewards patience. Waiting for the right opening
+                can be better than swinging at everything.
+            </div>
+
+        </section>
+
+
+        <!-- BUILD UHC -->
+
+        <section id="builduhc">
+
+            <h2>
+                <span class="sticker">🧱</span>
+                Build UHC
+            </h2>
+
+            <p>
+                Build UHC combines PvP, building and survival.
+                This makes it very different from normal sword fighting.
+            </p>
+
+
+            <h3>Building</h3>
+
+            <p>
+                Blocks can be used to create cover, change your position,
+                block an approach, escape or create height.
+            </p>
+
+            <p>
+                Random block placement isn't useful.
+                Every block should have a purpose.
+            </p>
+
+
+            <h3>Healing</h3>
+
+            <p>
+                Manage healing carefully. Don't waste resources without
+                a reason, but don't wait until you're already in a
+                terrible position.
+            </p>
+
+
+            <h3>Terrain</h3>
+
+            <p>
+                Learn to use the environment. A hill, tree, cave or wall
+                can completely change the fight.
+            </p>
+
+
+            <h3>Speed Building</h3>
+
+            <p>
+                Fast building is useful, but accuracy comes first.
+            </p>
+
+            <p>
+                <strong>
+                    Correct Placement → Consistent Placement → Faster Placement
+                </strong>
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                A block can be a weapon, a shield, an escape route or a bridge.
+                Learn to see it as more than just a building block.
+            </div>
+
+        </section>
+
+
+        <!-- MANHUNT -->
+
+        <section id="manhunt">
+
+            <h2>
+                Manhunt PvP
+            </h2>
+
+            <p>
+                Manhunt isn't purely PvP. It is also tracking, movement,
+                survival and decision-making.
+            </p>
+
+
+            <h3>As the Hunter</h3>
+
+            <ul>
+                <li>Track the player.</li>
+                <li>Predict their route.</li>
+                <li>Cut off paths.</li>
+                <li>Work with teammates.</li>
+                <li>Force them into difficult terrain.</li>
+            </ul>
+
+
+            <h3>As the Hunted Player</h3>
+
+            <p>
+                Don't run randomly. Look at the terrain and keep possible
+                escape routes in mind.
+            </p>
+
+            <ul>
+                <li>Use terrain.</li>
+                <li>Change direction.</li>
+                <li>Avoid predictable movement.</li>
+                <li>Keep an escape route.</li>
+                <li>Make quick decisions.</li>
+            </ul>
+
+
+            <h3>Decision Making</h3>
+
+            <p>
+                Manhunt often gives you very little time to think.
+                You may need to decide whether to fight, run, hide or
+                change direction.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                If everyone knows where you're going, you're not escaping —
+                you're just taking the long way there.
+            </div>
+
+        </section>
+
+
+        <!-- CART -->
+
+        <section id="cart">
+
+            <h2>
+                <span class="sticker">🚋</span>
+                Cart PvP
+            </h2>
+
+            <p>
+                Cart PvP is a more specialized PvP style involving minecarts.
+                It requires understanding both combat and minecart mechanics.
+            </p>
+
+
+            <h3>Movement</h3>
+
+            <p>
+                Minecarts can change how players move around an area.
+                Understand rail direction, speed, terrain and positioning.
+            </p>
+
+
+            <h3>Setup</h3>
+
+            <p>
+                Don't try complicated setups immediately.
+                Start by understanding how minecarts behave.
+            </p>
+
+
+            <h3>Combat Awareness</h3>
+
+            <p>
+                Don't focus so heavily on the cart that you forget the
+                opponent. Your opponent can react too.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                Practice specialized cart mechanics in a test world first.
+                Knowing how the mechanics behave is better than improvising
+                everything during a fight.
+            </div>
+
+        </section>
+
+
+        <!-- DIAMOND SMP -->
+
+        <section id="diamond">
+
+            <h2>
+                <span class="sticker">🛡️</span>
+                Diamond SMP PvP
+            </h2>
+
+            <p>
+                Diamond SMP PvP is more survival-oriented than a simple
+                PvP arena. You might spend hours collecting your gear,
+                so losing everything can be painful.
+            </p>
+
+
+            <h3>Gear</h3>
+
+            <ul>
+                <li>Armor</li>
+                <li>Weapon</li>
+                <li>Food</li>
+                <li>Durability</li>
+                <li>Defensive items</li>
+                <li>Utility items</li>
+            </ul>
+
+
+            <h3>Environment</h3>
+
+            <p>
+                SMP fights don't always happen in flat arenas.
+                You might fight near a base, in a forest, cave,
+                mountain or near water.
+            </p>
+
+
+            <h3>Risk Management</h3>
+
+            <p>
+                Ask yourself:
+                <strong>"What do I gain if I win?"</strong>
+            </p>
+
+            <p>
+                And:
+                <strong>"What do I lose if I die?"</strong>
+            </p>
+
+            <p>
+                Sometimes avoiding a fight is the better decision.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                In an SMP, surviving with your gear can be a bigger win
+                than getting one unnecessary kill.
+            </div>
+
+        </section>
+
+
+        <!-- NETHERITE SMP -->
+
+        <section id="netherite">
+
+            <h2>
+                <span class="sticker">🛡️</span>
+                Netherite SMP PvP
+            </h2>
+
+            <p>
+                Netherite SMP PvP is usually more focused on high-value
+                equipment and experienced players.
+            </p>
+
+
+            <h3>Preparation</h3>
+
+            <p>
+                Before fighting, check everything.
+            </p>
+
+            <ul>
+                <li>Armor durability</li>
+                <li>Weapon durability</li>
+                <li>Food</li>
+                <li>Defensive items</li>
+                <li>Utility items</li>
+                <li>Inventory</li>
+                <li>Escape route</li>
+            </ul>
+
+
+            <h3>Don't Waste Resources</h3>
+
+            <p>
+                High-level PvP can involve expensive items.
+                Don't throw away valuable resources just to look aggressive.
+            </p>
+
+
+            <h3>Read Your Opponent</h3>
+
+            <p>
+                Watch how they fight.
+            </p>
+
+            <p>
+                Maybe they rush immediately, always retreat, depend on
+                one weapon or repeat the same movement.
+            </p>
+
+            <p>
+                Once you understand their habits, you can adapt.
+            </p>
+
+
+            <h3>Long Fights</h3>
+
+            <p>
+                Some SMP fights aren't decided in a few seconds.
+                You may need to manage your resources over a longer period.
+            </p>
+
+            <p>
+                Patience becomes extremely important.
+            </p>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                The strongest player isn't always the one who attacks first —
+                sometimes it's the one who makes fewer mistakes.
+            </div>
+
+        </section>
+
+
+        <!-- PROGRESSION -->
+
+        <section>
+
+            <h2>PvP Skill Progression</h2>
+
+
+            <div class="progression">
+                <strong>Beginner</strong>
+                <br>
+                Sword PvP → Axe PvP → Basic Movement
+            </div>
+
+
+            <div class="progression">
+                <strong>Intermediate</strong>
+                <br>
+                Build UHC → Manhunt → Diamond SMP
+            </div>
+
+
+            <div class="progression">
+                <strong>Advanced</strong>
+                <br>
+                Mace → Spear + Mace → Spear + Elytra
+            </div>
+
+
+            <div class="progression">
+                <strong>Specialist</strong>
+                <br>
+                Crystal → Anchor → Cart PvP → High-Level SMP PvP
+            </div>
+
+
+            <div class="legend-tip">
+                <b>LEGEND TIP:</b>
+                The fastest way to improve isn't playing every PvP mode.
+                Pick one, practice it seriously, find your mistakes,
+                and then move to the next.
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Minecraft PvP Guide
+        </p>
+
+        <p>
+            <strong>Keep practicing. Keep improving.</strong>
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
