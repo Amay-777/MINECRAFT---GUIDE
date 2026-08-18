@@ -7,7 +7,12 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Minecraft Guide</title>
+    <meta name="description"
+        content="Minecraft Guide by Amay Kumar Bhatt. Learn Minecraft PvP, crafting, mining, building and multiplayer tips.">
+
+    <meta name="robots" content="index, follow">
+
+    <title>Minecraft Guide | Amay Kumar Bhatt</title>
 
 
     <style>
@@ -115,32 +120,6 @@
         }
 
 
-        /* =========================
-           CREATOR NAME - TOP
-        ========================= */
-
-        .creator-top {
-
-            position: relative;
-
-            margin: 0 0 18px 0 !important;
-
-            color: #55d65c !important;
-
-            font-size: 14px !important;
-
-            font-weight: bold;
-
-            letter-spacing: 2px;
-
-            text-transform: uppercase;
-        }
-
-
-        /* =========================
-           MAIN TITLE
-        ========================= */
-
         header h1 {
 
             position: relative;
@@ -162,6 +141,91 @@
             color: #9da99e;
 
             font-size: 17px;
+        }
+
+
+        /* =========================
+           AUTHOR
+        ========================= */
+
+        .author {
+
+            position: relative;
+
+            display: inline-block;
+
+            margin-bottom: 18px;
+
+            padding: 8px 16px;
+
+            color: #70f579;
+
+            background: #102713;
+
+            border: 1px solid #3fa34d;
+
+            border-radius: 7px;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            letter-spacing: 1px;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+
+        .author:hover {
+
+            transform: translateY(-3px);
+
+            background: #16381b;
+
+            box-shadow:
+                0 0 15px #3fa34d44;
+        }
+
+
+        /* =========================
+           GOOGLE TEXT
+        ========================= */
+
+        .google-status {
+
+            display: inline-block;
+
+            margin-top: 18px;
+
+            padding: 7px 14px;
+
+            background: #0d1c10;
+
+            border: 1px solid #294f2e;
+
+            border-radius: 6px;
+
+            color: #8bcf91;
+
+            font-size: 13px;
+
+            transition:
+                background 0.3s ease,
+                border-color 0.3s ease,
+                transform 0.3s ease;
+        }
+
+
+        .google-status:hover {
+
+            background: #143019;
+
+            border-color: #3fa34d;
+
+            transform: translateY(-2px);
         }
 
 
@@ -510,9 +574,6 @@
 
             border-radius: 6px;
 
-            box-shadow:
-                0 0 0 transparent;
-
             transition:
                 transform 0.3s ease,
                 background 0.3s ease,
@@ -663,37 +724,25 @@
         }
 
 
-        /* =========================
-           CREATOR NAME - BOTTOM
-        ========================= */
+        .footer-author {
 
-        .creator-bottom {
-
-            margin-top: 20px;
-
-            color: #55d65c !important;
-
-            font-size: 14px;
+            color: #70f579;
 
             font-weight: bold;
 
-            letter-spacing: 2px;
+            font-size: 16px;
 
-            text-transform: uppercase;
-
-            transition:
-                color 0.3s ease,
-                text-shadow 0.3s ease;
+            letter-spacing: 1px;
         }
 
 
-        .creator-bottom:hover {
+        .footer-google {
 
-            color: #7cff85 !important;
+            margin-top: 10px;
 
-            text-shadow:
-                0 0 8px #55d65c88,
-                0 0 18px #3fa34d55;
+            color: #718272;
+
+            font-size: 13px;
         }
 
 
@@ -718,14 +767,6 @@
             header p {
 
                 font-size: 14px;
-            }
-
-
-            .creator-top {
-
-                font-size: 12px !important;
-
-                letter-spacing: 1.5px;
             }
 
 
@@ -780,17 +821,22 @@
 
 <header>
 
-    <p class="creator-top">
+    <div class="author">
         MADE BY AMAY KUMAR BHATT
-    </p>
+    </div>
 
-    <h1>
-        Minecraft Guide
-    </h1>
+
+    <h1>Minecraft Guide</h1>
+
 
     <p>
         PvP • Crafting • Mining • Building • Multiplayer
     </p>
+
+
+    <div class="google-status">
+        ✓ Available in Google Search
+    </div>
 
 </header>
 
@@ -1226,16 +1272,23 @@
 
 <footer>
 
+    <p class="footer-author">
+        MADE BY AMAY KUMAR BHATT
+    </p>
+
+
     <p>
         Made by a Minecraft player 🎮
     </p>
+
 
     <p>
         <b>Keep mining. Keep building.</b>
     </p>
 
-    <p class="creator-bottom">
-        MADE BY AMAY KUMAR BHATT
+
+    <p class="footer-google">
+        Available in Google Search
     </p>
 
 </footer>
