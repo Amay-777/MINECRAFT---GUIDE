@@ -115,7 +115,31 @@
         }
 
 
-        /* NO GLOW ANIMATION ON TITLE */
+        /* =========================
+           CREATOR NAME - TOP
+        ========================= */
+
+        .creator-top {
+
+            position: relative;
+
+            margin: 0 0 18px 0 !important;
+
+            color: #55d65c !important;
+
+            font-size: 14px !important;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =========================
+           MAIN TITLE
+        ========================= */
 
         header h1 {
 
@@ -255,8 +279,6 @@
                 background 0.35s ease;
         }
 
-
-        /* GREEN LIGHT INSIDE CARDS */
 
         section::before {
 
@@ -642,6 +664,40 @@
 
 
         /* =========================
+           CREATOR NAME - BOTTOM
+        ========================= */
+
+        .creator-bottom {
+
+            margin-top: 20px;
+
+            color: #55d65c !important;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+
+            transition:
+                color 0.3s ease,
+                text-shadow 0.3s ease;
+        }
+
+
+        .creator-bottom:hover {
+
+            color: #7cff85 !important;
+
+            text-shadow:
+                0 0 8px #55d65c88,
+                0 0 18px #3fa34d55;
+        }
+
+
+        /* =========================
            MOBILE
         ========================= */
 
@@ -662,6 +718,14 @@
             header p {
 
                 font-size: 14px;
+            }
+
+
+            .creator-top {
+
+                font-size: 12px !important;
+
+                letter-spacing: 1.5px;
             }
 
 
@@ -716,7 +780,13 @@
 
 <header>
 
-    <h1>Minecraft Guide</h1>
+    <p class="creator-top">
+        MADE BY AMAY KUMAR BHATT
+    </p>
+
+    <h1>
+        Minecraft Guide
+    </h1>
 
     <p>
         PvP • Crafting • Mining • Building • Multiplayer
@@ -1162,6 +1232,10 @@
 
     <p>
         <b>Keep mining. Keep building.</b>
+    </p>
+
+    <p class="creator-bottom">
+        MADE BY AMAY KUMAR BHATT
     </p>
 
 </footer>
