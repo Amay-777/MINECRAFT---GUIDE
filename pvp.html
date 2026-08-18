@@ -7,32 +7,109 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-        content="Minecraft Guide by Amay Kumar Bhatt. Learn Minecraft PvP, crafting, mining, building and multiplayer tips.">
+    <!-- =========================
+         SEO
+    ========================= -->
 
-    <meta name="robots" content="index, follow">
+    <title>Minecraft PvP Guide - Sword, Mace, Crystal, Axe & More</title>
 
-    <title>Minecraft Guide | Amay Kumar Bhatt</title>
+    <meta
+        name="description"
+        content="Complete Minecraft PvP guide covering Sword PvP, Mace PvP, Spear PvP, Crystal PvP, Anchor PvP, Axe PvP, Build UHC, Manhunt, Cart PvP, Diamond SMP and Netherite SMP."
+    >
 
+    <meta
+        name="keywords"
+        content="Minecraft PvP guide, Minecraft PvP tips, Sword PvP, Mace PvP, Crystal PvP, Anchor PvP, Axe PvP, Spear PvP, Build UHC, Manhunt PvP, Diamond SMP PvP, Netherite SMP PvP"
+    >
+
+    <meta name="author" content="Amay Kumar Bhatt">
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
+
+    <!-- Replace this with your real website URL -->
+    <link
+        rel="canonical"
+        href="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/pvp.html"
+    >
+
+
+    <!-- =========================
+         SOCIAL / GOOGLE PREVIEW
+    ========================= -->
+
+    <meta
+        property="og:title"
+        content="Minecraft PvP Guide - Complete PvP Tips"
+    >
+
+    <meta
+        property="og:description"
+        content="Learn Minecraft PvP including Sword, Mace, Spear, Crystal, Anchor, Axe, Build UHC and SMP PvP."
+    >
+
+    <meta
+        property="og:type"
+        content="website"
+    >
+
+    <meta
+        property="og:url"
+        content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/pvp.html"
+    >
+
+
+    <!-- =========================
+         STRUCTURED DATA
+    ========================= -->
+
+    <script type="application/ld+json">
+
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Minecraft PvP Guide",
+        "description": "A detailed Minecraft PvP guide covering Sword PvP, Mace PvP, Spear PvP, Crystal PvP, Anchor PvP, Axe PvP, Build UHC, Manhunt and SMP PvP.",
+        "author": {
+            "@type": "Person",
+            "name": "Amay Kumar Bhatt"
+        },
+        "about": {
+            "@type": "VideoGame",
+            "name": "Minecraft"
+        }
+    }
+
+    </script>
+
+
+    <!-- =========================
+         CSS
+    ========================= -->
 
     <style>
-
-        /* =========================
-           BASIC
-        ========================= */
 
         * {
             box-sizing: border-box;
         }
 
+
         html {
             scroll-behavior: smooth;
         }
 
+
         body {
+
             margin: 0;
 
-            font-family: Arial, Helvetica, sans-serif;
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
 
             background:
                 radial-gradient(
@@ -58,7 +135,7 @@
 
             background: #080c09;
 
-            padding: 75px 20px;
+            padding: 65px 20px;
 
             text-align: center;
 
@@ -67,8 +144,7 @@
             overflow: hidden;
 
             box-shadow:
-                0 5px 25px #000000aa,
-                0 0 25px #3fa34d22;
+                0 5px 25px #000000aa;
         }
 
 
@@ -79,29 +155,30 @@
             position: absolute;
 
             width: 350px;
+
             height: 350px;
 
-            top: -220px;
+            top: -230px;
+
             left: 50%;
 
             transform: translateX(-50%);
 
-            background: #3fa34d22;
+            background: #3fa34d20;
 
             border-radius: 50%;
 
-            filter: blur(35px);
+            filter: blur(40px);
 
             animation:
-                headerGlow 4s ease-in-out infinite alternate;
+                headerPulse 5s ease-in-out infinite alternate;
         }
 
 
-        @keyframes headerGlow {
+        @keyframes headerPulse {
 
             from {
-
-                opacity: 0.3;
+                opacity: 0.25;
 
                 transform:
                     translateX(-50%)
@@ -109,14 +186,12 @@
             }
 
             to {
-
-                opacity: 0.8;
+                opacity: 0.75;
 
                 transform:
                     translateX(-50%)
-                    scale(1.2);
+                    scale(1.25);
             }
-
         }
 
 
@@ -129,6 +204,8 @@
             color: #61e66b;
 
             font-size: 48px;
+
+            letter-spacing: 1px;
         }
 
 
@@ -136,7 +213,7 @@
 
             position: relative;
 
-            margin-top: 12px;
+            margin-top: 10px;
 
             color: #9da99e;
 
@@ -150,82 +227,19 @@
 
         .author {
 
-            position: relative;
-
-            display: inline-block;
-
-            margin-bottom: 18px;
-
-            padding: 8px 16px;
-
-            color: #70f579;
-
-            background: #102713;
-
-            border: 1px solid #3fa34d;
-
-            border-radius: 7px;
-
-            font-size: 14px;
-
-            font-weight: bold;
-
-            letter-spacing: 1px;
-
-            transition:
-                transform 0.3s ease,
-                background 0.3s ease,
-                box-shadow 0.3s ease;
-        }
-
-
-        .author:hover {
-
-            transform: translateY(-3px);
-
-            background: #16381b;
-
-            box-shadow:
-                0 0 15px #3fa34d44;
-        }
-
-
-        /* =========================
-           GOOGLE TEXT
-        ========================= */
-
-        .google-status {
-
-            display: inline-block;
-
             margin-top: 18px;
 
-            padding: 7px 14px;
+            color: #55d65c;
 
-            background: #0d1c10;
+            font-size: 15px;
 
-            border: 1px solid #294f2e;
-
-            border-radius: 6px;
-
-            color: #8bcf91;
-
-            font-size: 13px;
-
-            transition:
-                background 0.3s ease,
-                border-color 0.3s ease,
-                transform 0.3s ease;
+            letter-spacing: 0.5px;
         }
 
 
-        .google-status:hover {
+        .author strong {
 
-            background: #143019;
-
-            border-color: #3fa34d;
-
-            transform: translateY(-2px);
+            color: #70f579;
         }
 
 
@@ -241,7 +255,7 @@
 
             z-index: 100;
 
-            padding: 14px;
+            padding: 13px;
 
             text-align: center;
 
@@ -260,15 +274,17 @@
 
             display: inline-block;
 
-            margin: 4px 5px;
+            margin: 4px;
 
-            padding: 8px 12px;
+            padding: 8px 11px;
 
             color: #aebaae;
 
             text-decoration: none;
 
             font-weight: bold;
+
+            font-size: 14px;
 
             border-radius: 7px;
 
@@ -314,6 +330,44 @@
 
 
         /* =========================
+           INTRO
+        ========================= */
+
+        .intro {
+
+            margin: 30px 0;
+
+            padding: 22px;
+
+            background: #111a12;
+
+            border-left: 4px solid #55d65c;
+
+            border-radius: 7px;
+
+            box-shadow:
+                0 5px 18px #00000055;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+
+        .intro:hover {
+
+            transform: translateX(6px);
+
+            background: #152119;
+
+            box-shadow:
+                0 8px 22px #00000088,
+                0 0 15px #3fa34d22;
+        }
+
+
+        /* =========================
            SECTIONS
         ========================= */
 
@@ -351,9 +405,11 @@
             position: absolute;
 
             width: 130px;
+
             height: 130px;
 
             top: -75px;
+
             right: -75px;
 
             background: #3fa34d18;
@@ -370,7 +426,7 @@
 
         section:hover::before {
 
-            transform: scale(2.5);
+            transform: scale(2.6);
 
             opacity: 1;
         }
@@ -402,12 +458,11 @@
 
             color: #61e66b;
 
+            font-size: 29px;
+
             border-bottom: 1px solid #315c36;
 
             padding-bottom: 10px;
-
-            text-shadow:
-                0 0 8px #3fa34d44;
 
             transition:
                 color 0.3s ease,
@@ -451,6 +506,12 @@
         }
 
 
+        strong {
+
+            color: #b9ee9c;
+        }
+
+
         /* =========================
            LISTS
         ========================= */
@@ -482,77 +543,6 @@
         li::marker {
 
             color: #55d65c;
-        }
-
-
-        /* =========================
-           LINKS
-        ========================= */
-
-        a {
-
-            color: #65e970;
-
-            transition: 0.25s;
-        }
-
-
-        a:hover {
-
-            color: #8aff91;
-        }
-
-
-        /* =========================
-           PVP BUTTON
-        ========================= */
-
-        .pvp-button {
-
-            display: inline-block;
-
-            margin-top: 12px;
-
-            padding: 12px 22px;
-
-            background: #153619;
-
-            color: #69ed73;
-
-            text-decoration: none;
-
-            font-weight: bold;
-
-            border: 1px solid #3fa34d;
-
-            border-radius: 8px;
-
-            box-shadow:
-                0 0 8px #3fa34d22;
-
-            transition:
-                transform 0.3s ease,
-                background 0.3s ease,
-                box-shadow 0.3s ease,
-                border-color 0.3s ease;
-        }
-
-
-        .pvp-button:hover {
-
-            background: #225b29;
-
-            color: #8cff93;
-
-            transform:
-                translateY(-4px)
-                scale(1.03);
-
-            border-color: #62ed6b;
-
-            box-shadow:
-                0 0 12px #55d65c88,
-                0 0 30px #3fa34d44;
         }
 
 
@@ -608,87 +598,157 @@
 
 
         /* =========================
-           BUILDING SECTION
+           PVP MODE LABEL
         ========================= */
 
-        #building {
+        .mode-label {
 
-            border: 2px solid #3fa34d;
+            display: inline-block;
 
-            background: #141d15;
+            margin-bottom: 12px;
 
-            box-shadow:
-                0 8px 25px #00000066,
-                0 0 10px #3fa34d22;
-        }
+            padding: 5px 10px;
 
+            background: #102713;
 
-        #building:hover {
+            color: #65e970;
 
-            border-color: #63e96d;
+            border: 1px solid #315d35;
 
-            box-shadow:
-                0 15px 40px #000000aa,
-                0 0 25px #3fa34d55,
-                inset 0 0 20px #3fa34d0c;
-        }
+            border-radius: 5px;
 
+            font-size: 12px;
 
-        .building-rule {
+            font-weight: bold;
 
-            background: #0b100c;
-
-            padding: 20px;
-
-            text-align: center;
-
-            border-radius: 8px;
-
-            margin-top: 25px;
-
-            border: 1px solid #315b35;
+            letter-spacing: 0.5px;
 
             transition:
-                background 0.3s ease,
-                border-color 0.3s ease,
-                transform 0.3s ease,
-                box-shadow 0.3s ease;
+                background 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease;
         }
 
 
-        .building-rule:hover {
+        .mode-label:hover {
 
-            background: #122215;
+            background: #183c1d;
 
             border-color: #55d65c;
 
-            transform: scale(1.02);
-
-            box-shadow:
-                0 0 18px #3fa34d44;
-        }
-
-
-        .building-rule b {
-
-            color: #55d65c;
-
-            font-size: 19px;
-
-            text-shadow:
-                0 0 8px #3fa34d66;
+            transform: translateY(-2px);
         }
 
 
         /* =========================
-           SMALL NOTE
+           PROGRESSION
         ========================= */
 
-        .small-note {
+        .progression {
 
-            color: #8f9b90;
+            background: #0d150e;
 
-            font-size: 14px;
+            padding: 18px;
+
+            margin: 13px 0;
+
+            border-radius: 8px;
+
+            border: 1px solid #29452d;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+
+        .progression:hover {
+
+            transform: translateX(7px);
+
+            background: #142117;
+
+            border-color: #55d65c;
+
+            box-shadow:
+                0 0 15px #3fa34d33;
+        }
+
+
+        .progression strong {
+
+            color: #65e970;
+        }
+
+
+        /* =========================
+           BACK TO HOME
+        ========================= */
+
+        .home-button {
+
+            display: inline-block;
+
+            margin-top: 12px;
+
+            padding: 11px 20px;
+
+            background: #153619;
+
+            color: #69ed73;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border: 1px solid #3fa34d;
+
+            border-radius: 8px;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+
+        .home-button:hover {
+
+            background: #225b29;
+
+            color: #8cff93;
+
+            transform:
+                translateY(-4px)
+                scale(1.03);
+
+            box-shadow:
+                0 0 12px #55d65c88,
+                0 0 30px #3fa34d44;
+        }
+
+
+        /* =========================
+           GOOGLE TEXT
+        ========================= */
+
+        .google-text {
+
+            text-align: center;
+
+            margin: 35px 0;
+
+            color: #778477;
+
+            font-size: 13px;
+        }
+
+
+        .google-text span {
+
+            color: #55d65c;
         }
 
 
@@ -702,7 +762,7 @@
 
             text-align: center;
 
-            padding: 35px 20px;
+            padding: 38px 20px;
 
             margin-top: 50px;
 
@@ -726,23 +786,11 @@
 
         .footer-author {
 
-            color: #70f579;
-
-            font-weight: bold;
-
-            font-size: 16px;
-
-            letter-spacing: 1px;
-        }
-
-
-        .footer-google {
-
             margin-top: 10px;
 
-            color: #718272;
+            color: #55d65c;
 
-            font-size: 13px;
+            font-size: 15px;
         }
 
 
@@ -754,7 +802,7 @@
 
             header {
 
-                padding: 60px 15px;
+                padding: 55px 15px;
             }
 
 
@@ -772,9 +820,11 @@
 
             nav a {
 
-                font-size: 13px;
+                font-size: 12px;
 
-                margin: 4px;
+                margin: 3px;
+
+                padding: 7px 8px;
             }
 
 
@@ -783,6 +833,12 @@
                 padding: 20px;
 
                 margin: 25px 0;
+            }
+
+
+            h2 {
+
+                font-size: 24px;
             }
 
         }
@@ -821,21 +877,14 @@
 
 <header>
 
-    <div class="author">
-        MADE BY AMAY KUMAR BHATT
-    </div>
-
-
-    <h1>Minecraft Guide</h1>
-
+    <h1>Minecraft PvP Guide</h1>
 
     <p>
-        PvP • Crafting • Mining • Building • Multiplayer
+        Sword • Mace • Spear • Crystal • Anchor • Axe • SMP PvP
     </p>
 
-
-    <div class="google-status">
-        ✓ Available in Google Search
+    <div class="author">
+        Made by <strong>Amay Kumar Bhatt</strong>
     </div>
 
 </header>
@@ -847,15 +896,29 @@
 
 <nav>
 
-    <a href="#pvp">⚔️ PvP</a>
+    <a href="#mace">🔨 Mace</a>
 
-    <a href="#crafting">🛠️ Crafting</a>
+    <a href="#spear-mace">🔱 Spear + Mace</a>
 
-    <a href="#difference">🌍 Multiplayer</a>
+    <a href="#spear-elytra">🪽 Elytra</a>
 
-    <a href="#mining">⛏️ Mining</a>
+    <a href="#sword">⚔️ Sword</a>
 
-    <a href="#building">🏠 Building</a>
+    <a href="#crystal">💎 Crystal</a>
+
+    <a href="#anchor">⚓ Anchor</a>
+
+    <a href="#axe">🪓 Axe</a>
+
+    <a href="#builduhc">🧱 Build UHC</a>
+
+    <a href="#manhunt">🏃 Manhunt</a>
+
+    <a href="#cart">🚋 Cart</a>
+
+    <a href="#diamond">🛡️ Diamond SMP</a>
+
+    <a href="#netherite">🛡️ Netherite SMP</a>
 
 </nav>
 
@@ -864,100 +927,259 @@
 
 
 <!-- =========================
-     PVP
+     INTRO
 ========================= -->
 
-<section id="pvp">
-
-    <h2>⚔️ PvP</h2>
+<div class="intro">
 
     <p>
-        PvP is basically fighting other players. It looks easy at first,
-        but good movement and timing take a lot of practice.
+
+        Minecraft PvP isn't only about clicking fast.
+
+        A good player needs to understand movement, timing,
+        positioning, aim, spacing, inventory management and
+        the mechanics of the PvP style they are playing.
+
+    </p>
+
+    <p>
+
+        This guide covers several Minecraft PvP styles,
+        from basic Sword PvP to advanced Mace, Crystal,
+        Anchor and SMP PvP.
+
+    </p>
+
+</div>
+
+
+<!-- =========================
+     MACE
+========================= -->
+
+<section id="mace">
+
+    <span class="mode-label">ADVANCED PVP</span>
+
+    <h2>🔨 Mace PvP — HT & LT</h2>
+
+    <p>
+
+        Mace PvP is heavily based around vertical movement.
+        Unlike normal sword PvP, getting above your opponent
+        can completely change the fight.
+
+    </p>
+
+    <p>
+
+        The mace becomes especially powerful when you can perform
+        a falling attack, so players spend a lot of time trying
+        to control their height and position.
+
     </p>
 
 
-    <h3>Some useful tips</h3>
+    <h3>LT Mace PvP</h3>
+
+    <p>
+
+        LT is a good starting point if you're learning mace combat.
+        Start with the basic mechanics instead of immediately trying
+        complicated techniques.
+
+    </p>
+
+
+    <h3>Height Control</h3>
+
+    <p>
+
+        Learn how your height affects your attack opportunity,
+        landing position and escape route.
+
+    </p>
+
+    <p>
+
+        You should always think about where you're going to land.
+        A common mistake is getting good height but then landing
+        somewhere terrible.
+
+    </p>
+
+
+    <h3>Movement</h3>
 
     <ul>
 
-        <li>Keep your crosshair near the enemy.</li>
+        <li>Practice strafing.</li>
 
-        <li>Don't just stand in one place.</li>
+        <li>Learn jump timing.</li>
 
-        <li>Learn how to strafe.</li>
+        <li>Change direction instead of moving predictably.</li>
 
-        <li>Keep your food ready.</li>
+        <li>Learn to control your landing.</li>
 
-        <li>Don't panic when your health gets low.</li>
-
-        <li>Practice your aim before playing serious PvP.</li>
+        <li>Move around obstacles effectively.</li>
 
     </ul>
+
+
+    <h3>Defensive Movement</h3>
+
+    <p>
+
+        If your attack doesn't work, don't just continue attacking.
+        Be ready to move away, gain distance, change your height
+        or reposition.
+
+    </p>
+
+
+    <h3>Item Switching</h3>
+
+    <p>
+
+        Mace PvP can involve switching between the mace, movement
+        items, defensive items and other utility items.
+
+    </p>
+
+    <p>
+
+        Fast switching is useful, but knowing what you need before
+        switching is even more important.
+
+    </p>
+
+
+    <h3>HT Mace PvP</h3>
+
+    <p>
+
+        HT players combine the basic mechanics much more quickly.
+        The fight becomes more about prediction, movement, timing
+        and reactions.
+
+    </p>
+
+
+    <h3>Wind Charges</h3>
+
+    <p>
+
+        Wind charges can dramatically change your movement.
+        They can help with gaining height, changing direction
+        or escaping.
+
+    </p>
+
+    <p>
+
+        Don't use them randomly. If you use one without knowing
+        where you're going, you can actually put yourself in
+        a worse position.
+
+    </p>
+
+
+    <h3>Elytra and Water</h3>
+
+    <p>
+
+        Elytra can add another layer of movement, while water can
+        help control fall damage and recover from mistakes.
+
+    </p>
 
 
     <div class="legend-tip">
 
         <b>LEGEND TIP:</b>
 
-        Don't always rush the enemy. Sometimes waiting for the right
-        moment gives you an easy hit.
+        In mace PvP, don't only watch your opponent —
+        watch your own height and landing position too.
 
     </div>
-
-
-    <a
-        href="pvp.html"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="pvp-button"
-    >
-        ⚔️ Open Full PvP Guide →
-    </a>
 
 </section>
 
 
 <!-- =========================
-     CRAFTING
+     SPEAR + MACE
 ========================= -->
 
-<section id="crafting">
+<section id="spear-mace">
 
-    <h2>🛠️ Crafting</h2>
+    <span class="mode-label">ADVANCED PVP</span>
+
+    <h2>🔱 Spear + Mace PvP</h2>
 
     <p>
-        Crafting is one of the first things you need to learn in Minecraft.
-        You start with simple wooden tools and slowly upgrade your gear.
+
+        Spear + mace is interesting because the two weapons can
+        have different roles.
+
+    </p>
+
+    <p>
+
+        The biggest mistake is treating them as two random weapons.
+        Instead, give each one a purpose.
+
     </p>
 
 
-    <h3>Useful things to craft early</h3>
+    <h3>Spear</h3>
 
-    <ul>
+    <p>
 
-        <li>Crafting Table</li>
+        The spear can be useful for maintaining pressure and
+        controlling the fight when you're not in the ideal position
+        for a mace attack.
 
-        <li>Wooden Pickaxe</li>
-
-        <li>Stone Pickaxe</li>
-
-        <li>Furnace</li>
-
-        <li>Chest</li>
-
-        <li>Shield</li>
-
-        <li>Iron Pickaxe</li>
-
-        <li>Bucket</li>
-
-    </ul>
+    </p>
 
 
     <p>
-        Try to get stone and iron quickly. Having an iron pickaxe and
-        a shield makes early survival much easier.
+
+        Think about:
+
+        <strong>Distance → Pressure → Positioning</strong>
+
+    </p>
+
+
+    <h3>Mace</h3>
+
+    <p>
+
+        The mace becomes more useful when you have a good opportunity
+        for a falling attack.
+
+    </p>
+
+
+    <h3>Switching</h3>
+
+    <p>
+
+        Fast switching is useful, but smart switching is more important.
+        If you're constantly switching without gaining an advantage,
+        you're only making the fight harder to control.
+
+    </p>
+
+
+    <h3>Practice</h3>
+
+    <p>
+
+        Practice fighting with the spear first. Then practice with
+        the mace. Once you're comfortable with both, practice
+        switching between them.
+
     </p>
 
 
@@ -965,8 +1187,8 @@
 
         <b>LEGEND TIP:</b>
 
-        Always keep a crafting table and some wood with you when
-        going far from your base.
+        Don't switch because you CAN switch.
+        Switch because the situation gives you a reason to.
 
     </div>
 
@@ -974,64 +1196,91 @@
 
 
 <!-- =========================
-     SINGLE PLAYER VS MULTIPLAYER
+     SPEAR ELYTRA
 ========================= -->
 
-<section id="difference">
+<section id="spear-elytra">
 
-    <h2>🌍 Single Player vs Multiplayer</h2>
+    <span class="mode-label">MOBILITY PVP</span>
 
-
-    <h3>Single Player</h3>
+    <h2>🪽 Spear + Elytra PvP</h2>
 
     <p>
-        In single player, it's just you and your world. You can build,
-        explore and play whenever you want.
+
+        Spear + Elytra focuses heavily on mobility.
+        Instead of fighting as if you're permanently on the ground,
+        you're constantly thinking about where you can move next.
+
     </p>
 
 
+    <h3>Ground Movement</h3>
+
     <ul>
 
-        <li>Play at your own speed.</li>
+        <li>Strafe properly.</li>
 
-        <li>Good for survival worlds.</li>
+        <li>Change direction.</li>
 
-        <li>Great for large building projects.</li>
+        <li>Maintain distance.</li>
 
-        <li>You control your own world.</li>
+        <li>Avoid predictable movement.</li>
 
     </ul>
 
 
-    <h3>Multiplayer</h3>
+    <h3>Elytra Movement</h3>
 
     <p>
-        Multiplayer is more social. You can play with friends or join
-        public servers and meet other players.
+
+        Elytra gives you much more freedom, but it also creates
+        new problems.
+
+    </p>
+
+    <p>
+
+        Think about:
+
+        <strong>Where am I flying?</strong>
+
+        <br>
+
+        <strong>Where am I landing?</strong>
+
+        <br>
+
+        <strong>Can my opponent predict my direction?</strong>
+
     </p>
 
 
-    <ul>
+    <h3>Don't Fly Randomly</h3>
 
-        <li>Play with friends.</li>
+    <p>
 
-        <li>Build together.</li>
+        Flying around constantly may look impressive, but it doesn't
+        automatically make you better.
 
-        <li>Trade items.</li>
+    </p>
 
-        <li>Play PvP.</li>
 
-        <li>Try different server game modes.</li>
+    <h3>Landing</h3>
 
-    </ul>
+    <p>
+
+        Landing is extremely important. A bad landing can leave you
+        too close, too far away, in a corner or in a dangerous area.
+
+    </p>
 
 
     <div class="legend-tip">
 
         <b>LEGEND TIP:</b>
 
-        Multiplayer is usually more fun with friends, but remember
-        that every server can have different rules.
+        The best Elytra movement isn't the fastest movement —
+        it's movement that puts you where you want to be.
 
     </div>
 
@@ -1039,61 +1288,668 @@
 
 
 <!-- =========================
-     MINING
+     SWORD
 ========================= -->
 
-<section id="mining">
+<section id="sword">
 
-    <h2>⛏️ Mining Tips</h2>
+    <span class="mode-label">FUNDAMENTAL PVP</span>
+
+    <h2>⚔️ Sword PvP — Beast Level</h2>
 
     <p>
-        Mining can be really useful, but going underground without
-        preparation is a good way to lose your stuff.
+
+        Sword PvP is one of the best ways to build your fundamental
+        PvP skills.
+
     </p>
 
 
-    <h3>Take these things with you</h3>
+    <p>
+
+        If you become really good at sword PvP, many other PvP
+        styles become easier because your aim, movement, timing,
+        spacing and reactions become stronger.
+
+    </p>
+
+
+    <h3>Aim</h3>
+
+    <p>
+
+        Your crosshair needs to stay near your opponent.
+        Don't only look at their body. Watch their movement and
+        predict where they're going.
+
+    </p>
+
+
+    <h3>Strafing</h3>
+
+    <p>
+
+        Strafing means moving sideways while fighting.
+        It makes your movement harder to predict.
+
+    </p>
+
+
+    <h3>Spacing</h3>
+
+    <p>
+
+        Distance matters. Too far away and your attack won't connect.
+        Too close and you can lose control of your movement.
+
+    </p>
+
+
+    <h3>Combos</h3>
+
+    <p>
+
+        A combo isn't simply hitting someone repeatedly.
+        It is about maintaining enough control that your opponent
+        struggles to respond.
+
+    </p>
+
+
+    <h3>Sprint Control</h3>
+
+    <p>
+
+        Learn how sprinting interacts with your attacks and
+        knockback rather than simply running forward and clicking.
+
+    </p>
+
+
+    <h3>Reaction</h3>
+
+    <p>
+
+        Don't decide everything before the fight starts.
+        Watch what your opponent does and adapt to their habits.
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        If your opponent becomes predictable, stop fighting
+        their character and start fighting their pattern.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CRYSTAL
+========================= -->
+
+<section id="crystal">
+
+    <span class="mode-label">SPECIALIST PVP</span>
+
+    <h2>💎 Crystal PvP</h2>
+
+    <p>
+
+        Crystal PvP has a much higher learning curve than basic
+        sword PvP.
+
+    </p>
+
+
+    <p>
+
+        It involves End Crystals, obsidian, defensive items,
+        positioning and fast reactions.
+
+    </p>
+
+
+    <h3>Crystal Placement</h3>
+
+    <p>
+
+        Understand where crystals can be placed and how their
+        explosion affects the surrounding area.
+
+    </p>
+
+
+    <p>
+
+        Don't only think:
+
+        <strong>"Can I place a crystal?"</strong>
+
+    </p>
+
+
+    <p>
+
+        Think:
+
+        <strong>"If I place it here, what happens next?"</strong>
+
+    </p>
+
+
+    <h3>Positioning</h3>
+
+    <p>
+
+        Your position matters constantly. Avoid giving your
+        opponent an easy setup while looking for opportunities.
+
+    </p>
+
+
+    <h3>Totem Management</h3>
+
+    <p>
+
+        Keep track of your defensive items. A common beginner
+        mistake is focusing so much on attacking that they forget
+        about defense.
+
+    </p>
+
+
+    <h3>Inventory</h3>
+
+    <p>
+
+        Crystal PvP can require many items, so your hotbar should
+        feel familiar.
+
+    </p>
+
+
+    <h3>Speed</h3>
+
+    <p>
+
+        Speed matters, but don't maximize speed before understanding
+        what you're doing.
+
+    </p>
+
+
+    <p>
+
+        <strong>
+            Understand → Practice → Increase Speed
+        </strong>
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Fast crystal PvP with bad decisions is still bad PvP.
+        Learn the correct action before trying to perform it faster.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ANCHOR
+========================= -->
+
+<section id="anchor">
+
+    <span class="mode-label">SPECIALIST PVP</span>
+
+    <h2>⚓ Anchor PvP</h2>
+
+    <p>
+
+        Anchor PvP is based around respawn anchors in the Nether.
+        It rewards players who understand positioning, timing
+        and defensive play.
+
+    </p>
+
+
+    <h3>Positioning</h3>
 
     <ul>
 
-        <li>Pickaxe</li>
+        <li>Check your health.</li>
+
+        <li>Watch your opponent's position.</li>
+
+        <li>Pay attention to nearby blocks.</li>
+
+        <li>Know your escape route.</li>
+
+        <li>Keep defensive items ready.</li>
+
+    </ul>
+
+
+    <h3>Timing</h3>
+
+    <p>
+
+        Don't rush just because you have an anchor available.
+        A bad setup can give your opponent an opportunity instead.
+
+    </p>
+
+
+    <h3>Defense</h3>
+
+    <p>
+
+        Always understand what happens if your plan fails.
+
+        <strong>
+            "If this doesn't work, where am I going?"
+        </strong>
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Before every risky play, have an escape plan.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     AXE
+========================= -->
+
+<section id="axe">
+
+    <span class="mode-label">FUNDAMENTAL PVP</span>
+
+    <h2>🪓 Axe PvP</h2>
+
+    <p>
+
+        Axe PvP has a different rhythm from sword PvP.
+        Axes have slower attacks but can be very useful against
+        shield users.
+
+    </p>
+
+
+    <h3>Shield Pressure</h3>
+
+    <p>
+
+        Learn when your opponent is depending heavily on their
+        shield and when you should change your approach.
+
+    </p>
+
+
+    <h3>Timing</h3>
+
+    <p>
+
+        Don't swing randomly. Learn to wait for useful attack
+        opportunities.
+
+    </p>
+
+
+    <h3>Movement</h3>
+
+    <p>
+
+        Movement still matters. Good positioning can create
+        much better attack opportunities.
+
+    </p>
+
+
+    <h3>Switching</h3>
+
+    <p>
+
+        Depending on the situation, you may want to change
+        weapons or defensive items.
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Axe PvP rewards patience. Waiting for the right opening
+        can be better than swinging at everything.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BUILD UHC
+========================= -->
+
+<section id="builduhc">
+
+    <span class="mode-label">BUILD + PVP</span>
+
+    <h2>🧱 Build UHC</h2>
+
+    <p>
+
+        Build UHC combines PvP, building and survival.
+        This makes it very different from normal sword fighting.
+
+    </p>
+
+
+    <h3>Building</h3>
+
+    <p>
+
+        Blocks can be used to create cover, change your position,
+        block an approach, escape or create height.
+
+    </p>
+
+
+    <p>
+
+        Random block placement isn't useful.
+        Every block should have a purpose.
+
+    </p>
+
+
+    <h3>Healing</h3>
+
+    <p>
+
+        Manage healing carefully. Don't waste resources without
+        a reason, but don't wait until you're already in a
+        terrible position.
+
+    </p>
+
+
+    <h3>Terrain</h3>
+
+    <p>
+
+        Learn to use the environment. A hill, tree, cave or wall
+        can completely change the fight.
+
+    </p>
+
+
+    <h3>Speed Building</h3>
+
+    <p>
+
+        Fast building is useful, but accuracy comes first.
+
+    </p>
+
+
+    <p>
+
+        <strong>
+            Correct Placement → Consistent Placement → Faster Placement
+        </strong>
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        A block can be a weapon, a shield, an escape route or a bridge.
+        Learn to see it as more than just a building block.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MANHUNT
+========================= -->
+
+<section id="manhunt">
+
+    <span class="mode-label">SURVIVAL PVP</span>
+
+    <h2>🏃 Manhunt PvP</h2>
+
+    <p>
+
+        Manhunt isn't purely PvP. It is also tracking, movement,
+        survival and decision-making.
+
+    </p>
+
+
+    <h3>As the Hunter</h3>
+
+    <ul>
+
+        <li>Track the player.</li>
+
+        <li>Predict their route.</li>
+
+        <li>Cut off paths.</li>
+
+        <li>Work with teammates.</li>
+
+        <li>Force them into difficult terrain.</li>
+
+    </ul>
+
+
+    <h3>As the Hunted Player</h3>
+
+    <ul>
+
+        <li>Use terrain.</li>
+
+        <li>Change direction.</li>
+
+        <li>Avoid predictable movement.</li>
+
+        <li>Keep an escape route.</li>
+
+        <li>Make quick decisions.</li>
+
+    </ul>
+
+
+    <h3>Decision Making</h3>
+
+    <p>
+
+        Manhunt often gives you very little time to think.
+        You may need to decide whether to fight, run, hide or
+        change direction.
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        If everyone knows where you're going, you're not escaping —
+        you're just taking the long way there.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CART
+========================= -->
+
+<section id="cart">
+
+    <span class="mode-label">SPECIALIST PVP</span>
+
+    <h2>🚋 Cart PvP</h2>
+
+    <p>
+
+        Cart PvP is a more specialized PvP style involving minecarts.
+        It requires understanding both combat and minecart mechanics.
+
+    </p>
+
+
+    <h3>Movement</h3>
+
+    <p>
+
+        Minecarts can change how players move around an area.
+        Understand rail direction, speed, terrain and positioning.
+
+    </p>
+
+
+    <h3>Setup</h3>
+
+    <p>
+
+        Don't try complicated setups immediately.
+        Start by understanding how minecarts behave.
+
+    </p>
+
+
+    <h3>Combat Awareness</h3>
+
+    <p>
+
+        Don't focus so heavily on the cart that you forget the
+        opponent. Your opponent can react too.
+
+    </p>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        Practice specialized cart mechanics in a test world first.
+        Knowing how the mechanics behave is better than improvising
+        everything during a fight.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     DIAMOND SMP
+========================= -->
+
+<section id="diamond">
+
+    <span class="mode-label">SMP PVP</span>
+
+    <h2>🛡️ Diamond SMP PvP</h2>
+
+    <p>
+
+        Diamond SMP PvP is more survival-oriented than a simple
+        PvP arena. You might spend hours collecting your gear,
+        so losing everything can be painful.
+
+    </p>
+
+
+    <h3>Gear</h3>
+
+    <ul>
+
+        <li>Armor</li>
+
+        <li>Weapon</li>
 
         <li>Food</li>
 
-        <li>Torches</li>
+        <li>Durability</li>
 
-        <li>Water Bucket</li>
+        <li>Defensive items</li>
 
-        <li>Some building blocks</li>
-
-        <li>Extra tools if possible</li>
+        <li>Utility items</li>
 
     </ul>
 
 
-    <h3>While mining</h3>
+    <h3>Environment</h3>
 
-    <ul>
+    <p>
 
-        <li>Light up dark areas.</li>
+        SMP fights don't always happen in flat arenas.
+        You might fight near a base, in a forest, cave,
+        mountain or near water.
 
-        <li>Keep an eye out for lava.</li>
+    </p>
 
-        <li>Don't dig straight down.</li>
 
-        <li>Don't fill your inventory with useless blocks.</li>
+    <h3>Risk Management</h3>
 
-        <li>Remember where you came from.</li>
+    <p>
 
-    </ul>
+        Ask yourself:
+
+        <strong>"What do I gain if I win?"</strong>
+
+    </p>
+
+
+    <p>
+
+        And:
+
+        <strong>"What do I lose if I die?"</strong>
+
+    </p>
+
+
+    <p>
+
+        Sometimes avoiding a fight is the better decision.
+
+    </p>
 
 
     <div class="legend-tip">
 
         <b>LEGEND TIP:</b>
 
-        Put torches on one side of the cave while entering. It makes
-        finding your way back much easier.
+        In an SMP, surviving with your gear can be a bigger win
+        than getting one unnecessary kill.
 
     </div>
 
@@ -1101,166 +1957,195 @@
 
 
 <!-- =========================
-     BUILDING
+     NETHERITE SMP
 ========================= -->
 
-<section id="building">
+<section id="netherite">
 
-    <h2>🏠 Building</h2>
+    <span class="mode-label">HIGH LEVEL SMP PVP</span>
 
+    <h2>🛡️ Netherite SMP PvP</h2>
 
     <p>
-        This is probably my favourite part of Minecraft. You don't need
-        to be an amazing builder from the start. Just keep trying
-        different shapes and blocks.
+
+        Netherite SMP PvP is usually more focused on high-value
+        equipment and experienced players.
+
     </p>
 
 
-    <h3>1. Start with the shape</h3>
-
-    <p>
-        Don't immediately start placing random blocks. First decide
-        what the building is going to look like.
-    </p>
-
+    <h3>Preparation</h3>
 
     <ul>
 
-        <li>Make a simple foundation.</li>
+        <li>Armor durability</li>
 
-        <li>Decide where the rooms will go.</li>
+        <li>Weapon durability</li>
 
-        <li>Think about the height of the building.</li>
+        <li>Food</li>
+
+        <li>Defensive items</li>
+
+        <li>Utility items</li>
+
+        <li>Inventory</li>
+
+        <li>Escape route</li>
 
     </ul>
 
 
-    <h3>2. Don't make everything a box</h3>
+    <h3>Don't Waste Resources</h3>
 
     <p>
-        A simple box can work, but adding small sections makes the
-        building look much better.
+
+        High-level PvP can involve expensive items.
+        Don't throw away valuable resources just to look aggressive.
+
     </p>
 
 
-    <ul>
-
-        <li>Add small towers.</li>
-
-        <li>Move some walls forward.</li>
-
-        <li>Add balconies.</li>
-
-        <li>Try different roof shapes.</li>
-
-    </ul>
-
-
-    <h3>3. Use a good block combination</h3>
+    <h3>Read Your Opponent</h3>
 
     <p>
-        You don't need 20 different blocks. Pick a few that look good
-        together and stick with them.
+
+        Watch how they fight.
+
+        Maybe they rush immediately, always retreat, depend on
+        one weapon or repeat the same movement.
+
     </p>
 
 
-    <ul>
-
-        <li>Main block</li>
-
-        <li>Secondary block</li>
-
-        <li>Roof block</li>
-
-        <li>Glass</li>
-
-        <li>Small decoration blocks</li>
-
-    </ul>
-
-
-    <h3>4. Add details</h3>
-
     <p>
-        Small details can make a normal build look much better.
+
+        Once you understand their habits, you can adapt.
+
     </p>
 
 
-    <ul>
-
-        <li>Windows</li>
-
-        <li>Lanterns</li>
-
-        <li>Fences</li>
-
-        <li>Plants</li>
-
-        <li>Stairs</li>
-
-        <li>Slabs</li>
-
-        <li>Trapdoors</li>
-
-    </ul>
-
-
-    <h3>5. Don't forget the area around the build</h3>
+    <h3>Long Fights</h3>
 
     <p>
-        Even a good house can look boring if it is sitting on a
-        completely flat piece of grass.
+
+        Some SMP fights aren't decided in a few seconds.
+        You may need to manage your resources over a longer period.
+
     </p>
 
 
-    <ul>
+    <p>
 
-        <li>Make a path to the house.</li>
+        Patience becomes extremely important.
 
-        <li>Add some trees.</li>
-
-        <li>Put lights around the area.</li>
-
-        <li>Add farms or small buildings.</li>
-
-        <li>Change the terrain a little.</li>
-
-    </ul>
-
-
-    <div class="building-rule">
-
-        <p>
-            <b>🔥 BUILDING RULE</b>
-        </p>
-
-        <p>
-            Shape → Blocks → Details
-        </p>
-
-    </div>
+    </p>
 
 
     <div class="legend-tip">
 
         <b>LEGEND TIP:</b>
 
-        Build a little, step back and look at it. If something looks
-        wrong, fix it before continuing.
-
-    </div>
-
-
-    <div class="legend-tip">
-
-        <b>LEGEND TIP:</b>
-
-        Mixing stairs, slabs and full blocks can make a wall look
-        much less flat.
+        The strongest player isn't always the one who attacks first —
+        sometimes it's the one who makes fewer mistakes.
 
     </div>
 
 </section>
+
+
+<!-- =========================
+     PROGRESSION
+========================= -->
+
+<section>
+
+    <h2>📈 Minecraft PvP Skill Progression</h2>
+
+
+    <div class="progression">
+
+        <strong>Beginner</strong>
+
+        <br>
+
+        Sword PvP → Axe PvP → Basic Movement
+
+    </div>
+
+
+    <div class="progression">
+
+        <strong>Intermediate</strong>
+
+        <br>
+
+        Build UHC → Manhunt → Diamond SMP
+
+    </div>
+
+
+    <div class="progression">
+
+        <strong>Advanced</strong>
+
+        <br>
+
+        Mace → Spear + Mace → Spear + Elytra
+
+    </div>
+
+
+    <div class="progression">
+
+        <strong>Specialist</strong>
+
+        <br>
+
+        Crystal → Anchor → Cart PvP → High-Level SMP PvP
+
+    </div>
+
+
+    <div class="legend-tip">
+
+        <b>LEGEND TIP:</b>
+
+        The fastest way to improve isn't playing every PvP mode.
+        Pick one, practice it seriously, find your mistakes,
+        and then move to the next.
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     GOOGLE TEXT
+========================= -->
+
+<div class="google-text">
+
+    <span>✓</span>
+
+    This Minecraft PvP guide is available on Google.
+
+</div>
+
+
+<!-- =========================
+     HOME BUTTON
+========================= -->
+
+<div style="text-align:center; margin:40px 0;">
+
+    <a
+        href="index.html"
+        class="home-button"
+    >
+        ← Back to Minecraft Guide
+    </a>
+
+</div>
 
 
 </main>
@@ -1272,24 +2157,19 @@
 
 <footer>
 
-    <p class="footer-author">
-        MADE BY AMAY KUMAR BHATT
+    <p>
+        Minecraft PvP Guide
     </p>
-
 
     <p>
-        Made by a Minecraft player 🎮
+        <b>Keep practicing. Keep improving.</b>
     </p>
 
+    <div class="footer-author">
 
-    <p>
-        <b>Keep mining. Keep building.</b>
-    </p>
+        Made by <strong>Amay Kumar Bhatt</strong>
 
-
-    <p class="footer-google">
-        Available in Google Search
-    </p>
+    </div>
 
 </footer>
 
